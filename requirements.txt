@@ -1,0 +1,34 @@
+# Mental Wellness Chatbot Requirements
+# Install these packages to run the chatbot
+
+# Core ML/NLP packages
+transformers>=4.20.0
+torch>=1.12.0
+accelerate>=0.20.0
+
+# Text processing
+nltk>=3.8
+textblob>=0.17.1
+
+# Data handling
+pandas>=1.5.0
+numpy>=1.24.0
+scikit-learn>=1.2.0
+
+# Database
+# sqlite3 (included with Python)
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+wordcloud>=1.9.0
+
+# Web API (optional)
+flask>=2.2.0
+flask-cors>=4.0.0
+
+# Additional utilities
+datetime
+re
+random
+warnings

@@ -1,0 +1,131 @@
+{
+  "chatbot_version": "1.0",
+  "creation_date": "2025-08-20T15:09:02.296134",
+  "readiness_score": "87.5%",
+  "knowledge_base": {
+    "anxiety": [
+      "It sounds like you're experiencing anxiety. Try the 4-7-8 breathing technique: inhale for 4, hold for 7, exhale for 8.",
+      "Anxiety can feel overwhelming. Remember, you're not alone. Consider grounding exercises like naming 5 things you can see, 4 you can hear, 3 you can touch, 2 you can smell, 1 you can taste.",
+      "When anxiety strikes, try progressive muscle relaxation. Start with your toes and work your way up, tensing and releasing each muscle group."
+    ],
+    "stress": [
+      "Stress is a natural response. Try breaking down your tasks into smaller, manageable steps.",
+      "Consider taking short breaks every hour. Even 5 minutes of mindfulness can help reset your stress levels.",
+      "Physical activity, even a short walk, can significantly reduce stress hormones like cortisol."
+    ],
+    "depression": [
+      "I hear you're going through a difficult time. Small steps matter - even getting out of bed is an achievement.",
+      "Depression can make everything feel harder. Consider reaching out to a mental health professional who can provide personalized support.",
+      "You matter, and your feelings are valid. Depression is treatable, and many people find relief with proper support."
+    ],
+    "sleep": [
+      "Good sleep hygiene is crucial for mental health. Try keeping a consistent sleep schedule.",
+      "Avoid screens 1 hour before bed and create a relaxing bedtime routine.",
+      "If racing thoughts keep you awake, try journaling or the 'worry time' technique - set aside 15 minutes earlier in the day to process concerns."
+    ],
+    "general": [
+      "Thank you for sharing. Your mental health matters, and seeking support is a sign of strength.",
+      "I'm here to listen and provide suggestions. Remember, if you're in crisis, please reach out to a mental health professional.",
+      "Taking care of your mental health is just as important as taking care of your physical health."
+    ]
+  },
+  "crisis_keywords": [
+    "suicide",
+    "kill myself",
+    "end my life",
+    "want to die",
+    "not worth living",
+    "better off dead",
+    "end it all",
+    "hurt myself",
+    "self harm",
+    "no point in living"
+  ],
+  "emergency_resources": {
+    "crisis_message": "I'm concerned about you. Your life has value and there are people who want to help.",
+    "helplines": [
+      "National Suicide Prevention Lifeline: 988 (US)",
+      "Crisis Text Line: Text HOME to 741741",
+      "International Association for Suicide Prevention: https://www.iasp.info/resources/Crisis_Centres/"
+    ]
+  },
+  "tone_templates": {
+    "calming": [
+      "I understand this feels overwhelming. Let's take this one step at a time. ",
+      "It's okay to feel this way. You're safe here, and we can work through this together. ",
+      "Take a deep breath with me. You're doing great by reaching out. "
+    ],
+    "encouraging": [
+      "You're showing real strength by talking about this. ",
+      "I believe in your ability to handle this challenge. ",
+      "You've overcome difficulties before, and you have the resilience to get through this too. "
+    ],
+    "supportive": [
+      "Thank you for trusting me with your feelings. ",
+      "Your emotions are completely valid, and it's important that you're expressing them. ",
+      "I'm here to support you through this. "
+    ]
+  },
+  "recommendation_resources": {
+    "anxiety": {
+      "exercises": [
+        "Box breathing exercise (4-4-4-4 pattern)",
+        "Progressive muscle relaxation",
+        "5-4-3-2-1 grounding technique"
+      ],
+      "content": [
+        "Guided meditation: \"Calm Anxiety\" by Headspace",
+        "Podcast: \"The Anxiety Guy\"",
+        "Article: \"Understanding Anxiety Triggers\""
+      ]
+    },
+    "stress": {
+      "exercises": [
+        "10-minute mindfulness meditation",
+        "Quick stress-relief stretches",
+        "Journaling for 5 minutes"
+      ],
+      "content": [
+        "Video: \"Stress Management Techniques\"",
+        "Podcast: \"Stress-Free with Kassandra\"",
+        "App recommendation: \"Insight Timer\""
+      ]
+    },
+    "depression": {
+      "exercises": [
+        "Gratitude journaling (3 things daily)",
+        "Gentle movement or walking",
+        "Connection activities (call a friend)"
+      ],
+      "content": [
+        "Book: \"Feeling Better\" by David Burns",
+        "Podcast: \"Mental Health Happy Hour\"",
+        "Support group finder: Psychology Today"
+      ]
+    },
+    "sleep": {
+      "exercises": [
+        "Sleep hygiene checklist",
+        "Bedtime relaxation routine",
+        "Body scan meditation"
+      ],
+      "content": [
+        "App: \"Sleep Stories\" by Calm",
+        "Podcast: \"Nothing Much Happens\"",
+        "Article: \"Science of Better Sleep\""
+      ]
+    }
+  },
+  "model_info": {
+    "sentiment_model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "emotion_model": "j-hartmann/emotion-english-distilroberta-base",
+    "database": "SQLite local storage",
+    "features": [
+      "Conversational Support",
+      "Mood Check-in System",
+      "Crisis Detection",
+      "Adaptive Responses",
+      "Recommendation Engine"
+    ]
+  }
+}
